@@ -1,1 +1,4 @@
-# Add project dependencies here.
+boto3==1.44.6
+groq==1.7.0
+python-dotenv==1.2.4
+tavily-python==0.8.5
