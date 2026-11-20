@@ -26,3 +26,11 @@ reports/
 *.njsproj
 *.sln
 *.sw?
+
+
+
+reports/*
+!reports/.gitkeep
+__pycache__/
+.terraform/
+*.tfstate*
