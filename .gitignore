@@ -28,6 +28,9 @@ reports/
 *.sw?
 
 
+*.tfstate
+*.tfstate.*
+crash.log
 
 reports/*
 !reports/.gitkeep
